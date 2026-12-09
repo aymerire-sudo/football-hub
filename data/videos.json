@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T16:10:39.725422+00:00",
+  "generated_at": "2026-12-09T02:01:31.847942+00:00",
   "teams": [
     {
       "id": "psg",
@@ -27,7 +27,7 @@
       "source_id": "bein-sports-france",
       "source_name": "beIN SPORTS France",
       "ok": true,
-      "count": 220,
+      "count": 32,
       "method": "yt-dlp",
       "error": null
     },
