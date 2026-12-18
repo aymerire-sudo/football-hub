@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T16:05:45.077655+00:00",
+  "generated_at": "2026-12-18T20:43:32.587321+00:00",
   "teams": [
     {
       "id": "psg",
@@ -35,7 +35,7 @@
       "source_id": "canal-plus-sport",
       "source_name": "CANAL+ Sport",
       "ok": true,
-      "count": 160,
+      "count": 136,
       "method": "yt-dlp",
       "error": null
     },
