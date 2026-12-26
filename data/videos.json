@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T15:04:16.132863+00:00",
+  "generated_at": "2026-12-26T19:59:57.706370+00:00",
   "teams": [
     {
       "id": "psg",
@@ -56,11 +56,1334 @@
       "error": null
     }
   ],
-  "videos": [],
-  "matches": [],
+  "videos": [
+    {
+      "id": "Q-4ky_6oQW0",
+      "title": "FROM EVERY ANGLE: \"TRUTH\" | OL-OM (1-2)",
+      "url": "https://www.youtube.com/watch?v=Q-4ky_6oQW0",
+      "published_at": null,
+      "updated_at": null,
+      "thumbnail": "https://i.ytimg.com/vi/Q-4ky_6oQW0/hqdefault.jpg",
+      "source_id": "ligue-1",
+      "source_name": "Ligue 1 McDonald's",
+      "source_channel_id": "",
+      "description": "",
+      "is_summary": true,
+      "match_key": "match|ol|marseille|football|date:unknown",
+      "match_title": "OL 1-2 Marseille",
+      "home_team": {
+        "id": "ol",
+        "name": "OL",
+        "followed": true
+      },
+      "away_team": {
+        "id": null,
+        "name": "Marseille",
+        "followed": false
+      },
+      "score": "1-2",
+      "competition": null,
+      "match_date": null,
+      "team_ids": [
+        "ol"
+      ],
+      "match_confidence": "title-pair",
+      "summary_keywords": [],
+      "teams": [
+        {
+          "id": "ol",
+          "name": "OL"
+        }
+      ],
+      "embed_allowed": true,
+      "availability_fr": null,
+      "availability_reason": "youtube-probe-unknown",
+      "availability_checked_at": "2026-12-26T19:57:08.385720+00:00"
+    },
+    {
+      "id": "XO5Vxp8F4P8",
+      "title": "OLYMPIQUE LYONNAIS - OLYMPIQUE DE MARSEILLE (1-2) | Week 14 - Ligue 1 McDonald's 26/27",
+      "url": "https://www.youtube.com/watch?v=XO5Vxp8F4P8",
+      "published_at": null,
+      "updated_at": null,
+      "thumbnail": "https://i.ytimg.com/vi/XO5Vxp8F4P8/hqdefault.jpg",
+      "source_id": "ligue-1",
+      "source_name": "Ligue 1 McDonald's",
+      "source_channel_id": "",
+      "description": "",
+      "is_summary": true,
+      "match_key": "match|ol|marseille|ligue-1|round:14",
+      "match_title": "OL 1-2 Marseille",
+      "home_team": {
+        "id": "ol",
+        "name": "OL",
+        "followed": true
+      },
+      "away_team": {
+        "id": null,
+        "name": "Marseille",
+        "followed": false
+      },
+      "score": "1-2",
+      "competition": "Ligue 1",
+      "match_date": null,
+      "team_ids": [
+        "ol"
+      ],
+      "match_confidence": "title-pair",
+      "summary_keywords": [],
+      "teams": [
+        {
+          "id": "ol",
+          "name": "OL"
+        }
+      ],
+      "embed_allowed": true,
+      "availability_fr": null,
+      "availability_reason": "youtube-probe-unknown",
+      "availability_checked_at": "2026-12-26T19:57:22.355913+00:00"
+    },
+    {
+      "id": "Bu_tdSyxNsM",
+      "title": "ESTAC TROYES - OLYMPIQUE LYONNAIS (1-2) | Week 13 - Ligue 1 McDonald's 26/27",
+      "url": "https://www.youtube.com/watch?v=Bu_tdSyxNsM",
+      "published_at": null,
+      "updated_at": null,
+      "thumbnail": "https://i.ytimg.com/vi/Bu_tdSyxNsM/hqdefault.jpg",
+      "source_id": "ligue-1",
+      "source_name": "Ligue 1 McDonald's",
+      "source_channel_id": "",
+      "description": "",
+      "is_summary": true,
+      "match_key": "match|troyes|ol|ligue-1|round:13",
+      "match_title": "Troyes 1-2 OL",
+      "home_team": {
+        "id": null,
+        "name": "Troyes",
+        "followed": false
+      },
+      "away_team": {
+        "id": "ol",
+        "name": "OL",
+        "followed": true
+      },
+      "score": "1-2",
+      "competition": "Ligue 1",
+      "match_date": null,
+      "team_ids": [
+        "ol"
+      ],
+      "match_confidence": "title-pair",
+      "summary_keywords": [],
+      "teams": [
+        {
+          "id": "ol",
+          "name": "OL"
+        }
+      ],
+      "embed_allowed": true,
+      "availability_fr": null,
+      "availability_reason": "youtube-probe-unknown",
+      "availability_checked_at": "2026-12-26T19:57:41.791379+00:00"
+    },
+    {
+      "id": "ogZ_SXzxfyU",
+      "title": "OLYMPIQUE LYONNAIS - AS MONACO (1-3) | Week 12 - Ligue 1 McDonald's 26/27",
+      "url": "https://www.youtube.com/watch?v=ogZ_SXzxfyU",
+      "published_at": null,
+      "updated_at": null,
+      "thumbnail": "https://i.ytimg.com/vi/ogZ_SXzxfyU/hqdefault.jpg",
+      "source_id": "ligue-1",
+      "source_name": "Ligue 1 McDonald's",
+      "source_channel_id": "",
+      "description": "",
+      "is_summary": true,
+      "match_key": "match|ol|monaco|ligue-1|round:12",
+      "match_title": "OL 1-3 Monaco",
+      "home_team": {
+        "id": "ol",
+        "name": "OL",
+        "followed": true
+      },
+      "away_team": {
+        "id": null,
+        "name": "Monaco",
+        "followed": false
+      },
+      "score": "1-3",
+      "competition": "Ligue 1",
+      "match_date": null,
+      "team_ids": [
+        "ol"
+      ],
+      "match_confidence": "title-pair",
+      "summary_keywords": [],
+      "teams": [
+        {
+          "id": "ol",
+          "name": "OL"
+        }
+      ],
+      "embed_allowed": true,
+      "availability_fr": null,
+      "availability_reason": "youtube-probe-unknown",
+      "availability_checked_at": "2026-12-26T19:57:57.414811+00:00"
+    },
+    {
+      "id": "Fo67e3Sz7vI",
+      "title": "LOSC LILLE - OLYMPIQUE LYONNAIS (0-1) | Week 11 - Ligue 1 McDonald's 26/27",
+      "url": "https://www.youtube.com/watch?v=Fo67e3Sz7vI",
+      "published_at": null,
+      "updated_at": null,
+      "thumbnail": "https://i.ytimg.com/vi/Fo67e3Sz7vI/hqdefault.jpg",
+      "source_id": "ligue-1",
+      "source_name": "Ligue 1 McDonald's",
+      "source_channel_id": "",
+      "description": "",
+      "is_summary": true,
+      "match_key": "match|lille|ol|ligue-1|round:11",
+      "match_title": "Lille 0-1 OL",
+      "home_team": {
+        "id": null,
+        "name": "Lille",
+        "followed": false
+      },
+      "away_team": {
+        "id": "ol",
+        "name": "OL",
+        "followed": true
+      },
+      "score": "0-1",
+      "competition": "Ligue 1",
+      "match_date": null,
+      "team_ids": [
+        "ol"
+      ],
+      "match_confidence": "title-pair",
+      "summary_keywords": [],
+      "teams": [
+        {
+          "id": "ol",
+          "name": "OL"
+        }
+      ],
+      "embed_allowed": true,
+      "availability_fr": null,
+      "availability_reason": "youtube-probe-unknown",
+      "availability_checked_at": "2026-12-26T19:58:13.863925+00:00"
+    },
+    {
+      "id": "ylrzxgwQeUg",
+      "title": "STADE BRESTOIS 29 - OLYMPIQUE LYONNAIS (2-0) | Week 10 - Ligue 1 McDonald's 26/27",
+      "url": "https://www.youtube.com/watch?v=ylrzxgwQeUg",
+      "published_at": null,
+      "updated_at": null,
+      "thumbnail": "https://i.ytimg.com/vi/ylrzxgwQeUg/hqdefault.jpg",
+      "source_id": "ligue-1",
+      "source_name": "Ligue 1 McDonald's",
+      "source_channel_id": "",
+      "description": "",
+      "is_summary": true,
+      "match_key": "match|brest|ol|ligue-1|round:10",
+      "match_title": "Brest 2-0 OL",
+      "home_team": {
+        "id": null,
+        "name": "Brest",
+        "followed": false
+      },
+      "away_team": {
+        "id": "ol",
+        "name": "OL",
+        "followed": true
+      },
+      "score": "2-0",
+      "competition": "Ligue 1",
+      "match_date": null,
+      "team_ids": [
+        "ol"
+      ],
+      "match_confidence": "title-pair",
+      "summary_keywords": [],
+      "teams": [
+        {
+          "id": "ol",
+          "name": "OL"
+        }
+      ],
+      "embed_allowed": true,
+      "availability_fr": null,
+      "availability_reason": "youtube-probe-unknown",
+      "availability_checked_at": "2026-12-26T19:58:31.919230+00:00"
+    },
+    {
+      "id": "lCzYvdGDFF0",
+      "title": "OLYMPIQUE LYONNAIS - ANGERS SCO (2-0) | Week 9 - Ligue 1 McDonald's 26/27",
+      "url": "https://www.youtube.com/watch?v=lCzYvdGDFF0",
+      "published_at": null,
+      "updated_at": null,
+      "thumbnail": "https://i.ytimg.com/vi/lCzYvdGDFF0/hqdefault.jpg",
+      "source_id": "ligue-1",
+      "source_name": "Ligue 1 McDonald's",
+      "source_channel_id": "",
+      "description": "",
+      "is_summary": true,
+      "match_key": "match|ol|angers|ligue-1|round:9",
+      "match_title": "OL 2-0 Angers",
+      "home_team": {
+        "id": "ol",
+        "name": "OL",
+        "followed": true
+      },
+      "away_team": {
+        "id": null,
+        "name": "Angers",
+        "followed": false
+      },
+      "score": "2-0",
+      "competition": "Ligue 1",
+      "match_date": null,
+      "team_ids": [
+        "ol"
+      ],
+      "match_confidence": "title-pair",
+      "summary_keywords": [],
+      "teams": [
+        {
+          "id": "ol",
+          "name": "OL"
+        }
+      ],
+      "embed_allowed": true,
+      "availability_fr": null,
+      "availability_reason": "youtube-probe-unknown",
+      "availability_checked_at": "2026-12-26T19:58:49.951565+00:00"
+    },
+    {
+      "id": "SPMb5AgVFik",
+      "title": "PARIS SAINT-GERMAIN - OLYMPIQUE LYONNAIS (2-0) | Week 8 - Ligue 1 McDonald's 26/27",
+      "url": "https://www.youtube.com/watch?v=SPMb5AgVFik",
+      "published_at": null,
+      "updated_at": null,
+      "thumbnail": "https://i.ytimg.com/vi/SPMb5AgVFik/hqdefault.jpg",
+      "source_id": "ligue-1",
+      "source_name": "Ligue 1 McDonald's",
+      "source_channel_id": "",
+      "description": "",
+      "is_summary": true,
+      "match_key": "match|psg|ol|ligue-1|round:8",
+      "match_title": "PSG 2-0 OL",
+      "home_team": {
+        "id": "psg",
+        "name": "PSG",
+        "followed": true
+      },
+      "away_team": {
+        "id": "ol",
+        "name": "OL",
+        "followed": true
+      },
+      "score": "2-0",
+      "competition": "Ligue 1",
+      "match_date": null,
+      "team_ids": [
+        "ol",
+        "psg"
+      ],
+      "match_confidence": "title-pair",
+      "summary_keywords": [],
+      "teams": [
+        {
+          "id": "psg",
+          "name": "PSG"
+        },
+        {
+          "id": "ol",
+          "name": "OL"
+        }
+      ],
+      "embed_allowed": true,
+      "availability_fr": null,
+      "availability_reason": "youtube-probe-unknown",
+      "availability_checked_at": "2026-12-26T19:59:09.975526+00:00"
+    },
+    {
+      "id": "pPR-dutWKGY",
+      "title": "OLYMPIQUE LYONNAIS - OGC NICE (2-1) | Week 7 - Ligue 1 McDonald's 26/27",
+      "url": "https://www.youtube.com/watch?v=pPR-dutWKGY",
+      "published_at": null,
+      "updated_at": null,
+      "thumbnail": "https://i.ytimg.com/vi/pPR-dutWKGY/hqdefault.jpg",
+      "source_id": "ligue-1",
+      "source_name": "Ligue 1 McDonald's",
+      "source_channel_id": "",
+      "description": "",
+      "is_summary": true,
+      "match_key": "match|ol|nice|ligue-1|round:7",
+      "match_title": "OL 2-1 Nice",
+      "home_team": {
+        "id": "ol",
+        "name": "OL",
+        "followed": true
+      },
+      "away_team": {
+        "id": null,
+        "name": "Nice",
+        "followed": false
+      },
+      "score": "2-1",
+      "competition": "Ligue 1",
+      "match_date": null,
+      "team_ids": [
+        "ol"
+      ],
+      "match_confidence": "title-pair",
+      "summary_keywords": [],
+      "teams": [
+        {
+          "id": "ol",
+          "name": "OL"
+        }
+      ],
+      "embed_allowed": true,
+      "availability_fr": null,
+      "availability_reason": "youtube-probe-unknown",
+      "availability_checked_at": "2026-12-26T19:59:26.785517+00:00"
+    },
+    {
+      "id": "Xd_qKvnCJso",
+      "title": "RC STRASBOURG ALSACE - PARIS SAINT-GERMAIN (1-3) | Week 7 - Ligue 1 McDonald's 26/27",
+      "url": "https://www.youtube.com/watch?v=Xd_qKvnCJso",
+      "published_at": null,
+      "updated_at": null,
+      "thumbnail": "https://i.ytimg.com/vi/Xd_qKvnCJso/hqdefault.jpg",
+      "source_id": "ligue-1",
+      "source_name": "Ligue 1 McDonald's",
+      "source_channel_id": "",
+      "description": "",
+      "is_summary": true,
+      "match_key": "match|strasbourg|psg|ligue-1|round:7",
+      "match_title": "Strasbourg 1-3 PSG",
+      "home_team": {
+        "id": null,
+        "name": "Strasbourg",
+        "followed": false
+      },
+      "away_team": {
+        "id": "psg",
+        "name": "PSG",
+        "followed": true
+      },
+      "score": "1-3",
+      "competition": "Ligue 1",
+      "match_date": null,
+      "team_ids": [
+        "psg"
+      ],
+      "match_confidence": "title-pair",
+      "summary_keywords": [],
+      "teams": [
+        {
+          "id": "psg",
+          "name": "PSG"
+        }
+      ],
+      "embed_allowed": true,
+      "availability_fr": null,
+      "availability_reason": "youtube-probe-unknown",
+      "availability_checked_at": "2026-12-26T19:59:43.420455+00:00"
+    },
+    {
+      "id": "M3s0KayuZK8",
+      "title": "PARIS SAINT-GERMAIN - LE MANS FC (3-1) | Week 6 - Ligue 1 McDonald's 26/27",
+      "url": "https://www.youtube.com/watch?v=M3s0KayuZK8",
+      "published_at": null,
+      "updated_at": null,
+      "thumbnail": "https://i.ytimg.com/vi/M3s0KayuZK8/hqdefault.jpg",
+      "source_id": "ligue-1",
+      "source_name": "Ligue 1 McDonald's",
+      "source_channel_id": "",
+      "description": "",
+      "is_summary": true,
+      "match_key": "match|psg|le-mans|ligue-1|round:6",
+      "match_title": "PSG 3-1 Le Mans",
+      "home_team": {
+        "id": "psg",
+        "name": "PSG",
+        "followed": true
+      },
+      "away_team": {
+        "id": null,
+        "name": "Le Mans",
+        "followed": false
+      },
+      "score": "3-1",
+      "competition": "Ligue 1",
+      "match_date": null,
+      "team_ids": [
+        "psg"
+      ],
+      "match_confidence": "title-pair",
+      "summary_keywords": [],
+      "teams": [
+        {
+          "id": "psg",
+          "name": "PSG"
+        }
+      ],
+      "embed_allowed": true,
+      "availability_fr": null,
+      "availability_reason": "youtube-probe-unknown",
+      "availability_checked_at": "2026-12-26T19:59:57.706245+00:00"
+    }
+  ],
+  "matches": [
+    {
+      "match_key": "match|ol|marseille|football|date:unknown",
+      "title": "OL 1-2 Marseille",
+      "home_team": {
+        "id": "ol",
+        "name": "OL",
+        "followed": true
+      },
+      "away_team": {
+        "id": null,
+        "name": "Marseille",
+        "followed": false
+      },
+      "score": "1-2",
+      "competition": null,
+      "match_date": null,
+      "published_at": null,
+      "team_ids": [
+        "ol"
+      ],
+      "team_names": [
+        "OL"
+      ],
+      "sources_count": 1,
+      "sources": [
+        {
+          "id": "ligue-1",
+          "name": "Ligue 1 McDonald's"
+        }
+      ],
+      "videos": [
+        {
+          "id": "Q-4ky_6oQW0",
+          "title": "FROM EVERY ANGLE: \"TRUTH\" | OL-OM (1-2)",
+          "url": "https://www.youtube.com/watch?v=Q-4ky_6oQW0",
+          "published_at": null,
+          "updated_at": null,
+          "thumbnail": "https://i.ytimg.com/vi/Q-4ky_6oQW0/hqdefault.jpg",
+          "source_id": "ligue-1",
+          "source_name": "Ligue 1 McDonald's",
+          "source_channel_id": "",
+          "description": "",
+          "is_summary": true,
+          "match_key": "match|ol|marseille|football|date:unknown",
+          "match_title": "OL 1-2 Marseille",
+          "home_team": {
+            "id": "ol",
+            "name": "OL",
+            "followed": true
+          },
+          "away_team": {
+            "id": null,
+            "name": "Marseille",
+            "followed": false
+          },
+          "score": "1-2",
+          "competition": null,
+          "match_date": null,
+          "team_ids": [
+            "ol"
+          ],
+          "match_confidence": "title-pair",
+          "summary_keywords": [],
+          "teams": [
+            {
+              "id": "ol",
+              "name": "OL"
+            }
+          ],
+          "embed_allowed": true,
+          "availability_fr": null,
+          "availability_reason": "youtube-probe-unknown",
+          "availability_checked_at": "2026-12-26T19:57:08.385720+00:00"
+        }
+      ]
+    },
+    {
+      "match_key": "match|ol|marseille|ligue-1|round:14",
+      "title": "OL 1-2 Marseille",
+      "home_team": {
+        "id": "ol",
+        "name": "OL",
+        "followed": true
+      },
+      "away_team": {
+        "id": null,
+        "name": "Marseille",
+        "followed": false
+      },
+      "score": "1-2",
+      "competition": "Ligue 1",
+      "match_date": null,
+      "published_at": null,
+      "team_ids": [
+        "ol"
+      ],
+      "team_names": [
+        "OL"
+      ],
+      "sources_count": 1,
+      "sources": [
+        {
+          "id": "ligue-1",
+          "name": "Ligue 1 McDonald's"
+        }
+      ],
+      "videos": [
+        {
+          "id": "XO5Vxp8F4P8",
+          "title": "OLYMPIQUE LYONNAIS - OLYMPIQUE DE MARSEILLE (1-2) | Week 14 - Ligue 1 McDonald's 26/27",
+          "url": "https://www.youtube.com/watch?v=XO5Vxp8F4P8",
+          "published_at": null,
+          "updated_at": null,
+          "thumbnail": "https://i.ytimg.com/vi/XO5Vxp8F4P8/hqdefault.jpg",
+          "source_id": "ligue-1",
+          "source_name": "Ligue 1 McDonald's",
+          "source_channel_id": "",
+          "description": "",
+          "is_summary": true,
+          "match_key": "match|ol|marseille|ligue-1|round:14",
+          "match_title": "OL 1-2 Marseille",
+          "home_team": {
+            "id": "ol",
+            "name": "OL",
+            "followed": true
+          },
+          "away_team": {
+            "id": null,
+            "name": "Marseille",
+            "followed": false
+          },
+          "score": "1-2",
+          "competition": "Ligue 1",
+          "match_date": null,
+          "team_ids": [
+            "ol"
+          ],
+          "match_confidence": "title-pair",
+          "summary_keywords": [],
+          "teams": [
+            {
+              "id": "ol",
+              "name": "OL"
+            }
+          ],
+          "embed_allowed": true,
+          "availability_fr": null,
+          "availability_reason": "youtube-probe-unknown",
+          "availability_checked_at": "2026-12-26T19:57:22.355913+00:00"
+        }
+      ]
+    },
+    {
+      "match_key": "match|troyes|ol|ligue-1|round:13",
+      "title": "Troyes 1-2 OL",
+      "home_team": {
+        "id": null,
+        "name": "Troyes",
+        "followed": false
+      },
+      "away_team": {
+        "id": "ol",
+        "name": "OL",
+        "followed": true
+      },
+      "score": "1-2",
+      "competition": "Ligue 1",
+      "match_date": null,
+      "published_at": null,
+      "team_ids": [
+        "ol"
+      ],
+      "team_names": [
+        "OL"
+      ],
+      "sources_count": 1,
+      "sources": [
+        {
+          "id": "ligue-1",
+          "name": "Ligue 1 McDonald's"
+        }
+      ],
+      "videos": [
+        {
+          "id": "Bu_tdSyxNsM",
+          "title": "ESTAC TROYES - OLYMPIQUE LYONNAIS (1-2) | Week 13 - Ligue 1 McDonald's 26/27",
+          "url": "https://www.youtube.com/watch?v=Bu_tdSyxNsM",
+          "published_at": null,
+          "updated_at": null,
+          "thumbnail": "https://i.ytimg.com/vi/Bu_tdSyxNsM/hqdefault.jpg",
+          "source_id": "ligue-1",
+          "source_name": "Ligue 1 McDonald's",
+          "source_channel_id": "",
+          "description": "",
+          "is_summary": true,
+          "match_key": "match|troyes|ol|ligue-1|round:13",
+          "match_title": "Troyes 1-2 OL",
+          "home_team": {
+            "id": null,
+            "name": "Troyes",
+            "followed": false
+          },
+          "away_team": {
+            "id": "ol",
+            "name": "OL",
+            "followed": true
+          },
+          "score": "1-2",
+          "competition": "Ligue 1",
+          "match_date": null,
+          "team_ids": [
+            "ol"
+          ],
+          "match_confidence": "title-pair",
+          "summary_keywords": [],
+          "teams": [
+            {
+              "id": "ol",
+              "name": "OL"
+            }
+          ],
+          "embed_allowed": true,
+          "availability_fr": null,
+          "availability_reason": "youtube-probe-unknown",
+          "availability_checked_at": "2026-12-26T19:57:41.791379+00:00"
+        }
+      ]
+    },
+    {
+      "match_key": "match|ol|monaco|ligue-1|round:12",
+      "title": "OL 1-3 Monaco",
+      "home_team": {
+        "id": "ol",
+        "name": "OL",
+        "followed": true
+      },
+      "away_team": {
+        "id": null,
+        "name": "Monaco",
+        "followed": false
+      },
+      "score": "1-3",
+      "competition": "Ligue 1",
+      "match_date": null,
+      "published_at": null,
+      "team_ids": [
+        "ol"
+      ],
+      "team_names": [
+        "OL"
+      ],
+      "sources_count": 1,
+      "sources": [
+        {
+          "id": "ligue-1",
+          "name": "Ligue 1 McDonald's"
+        }
+      ],
+      "videos": [
+        {
+          "id": "ogZ_SXzxfyU",
+          "title": "OLYMPIQUE LYONNAIS - AS MONACO (1-3) | Week 12 - Ligue 1 McDonald's 26/27",
+          "url": "https://www.youtube.com/watch?v=ogZ_SXzxfyU",
+          "published_at": null,
+          "updated_at": null,
+          "thumbnail": "https://i.ytimg.com/vi/ogZ_SXzxfyU/hqdefault.jpg",
+          "source_id": "ligue-1",
+          "source_name": "Ligue 1 McDonald's",
+          "source_channel_id": "",
+          "description": "",
+          "is_summary": true,
+          "match_key": "match|ol|monaco|ligue-1|round:12",
+          "match_title": "OL 1-3 Monaco",
+          "home_team": {
+            "id": "ol",
+            "name": "OL",
+            "followed": true
+          },
+          "away_team": {
+            "id": null,
+            "name": "Monaco",
+            "followed": false
+          },
+          "score": "1-3",
+          "competition": "Ligue 1",
+          "match_date": null,
+          "team_ids": [
+            "ol"
+          ],
+          "match_confidence": "title-pair",
+          "summary_keywords": [],
+          "teams": [
+            {
+              "id": "ol",
+              "name": "OL"
+            }
+          ],
+          "embed_allowed": true,
+          "availability_fr": null,
+          "availability_reason": "youtube-probe-unknown",
+          "availability_checked_at": "2026-12-26T19:57:57.414811+00:00"
+        }
+      ]
+    },
+    {
+      "match_key": "match|lille|ol|ligue-1|round:11",
+      "title": "Lille 0-1 OL",
+      "home_team": {
+        "id": null,
+        "name": "Lille",
+        "followed": false
+      },
+      "away_team": {
+        "id": "ol",
+        "name": "OL",
+        "followed": true
+      },
+      "score": "0-1",
+      "competition": "Ligue 1",
+      "match_date": null,
+      "published_at": null,
+      "team_ids": [
+        "ol"
+      ],
+      "team_names": [
+        "OL"
+      ],
+      "sources_count": 1,
+      "sources": [
+        {
+          "id": "ligue-1",
+          "name": "Ligue 1 McDonald's"
+        }
+      ],
+      "videos": [
+        {
+          "id": "Fo67e3Sz7vI",
+          "title": "LOSC LILLE - OLYMPIQUE LYONNAIS (0-1) | Week 11 - Ligue 1 McDonald's 26/27",
+          "url": "https://www.youtube.com/watch?v=Fo67e3Sz7vI",
+          "published_at": null,
+          "updated_at": null,
+          "thumbnail": "https://i.ytimg.com/vi/Fo67e3Sz7vI/hqdefault.jpg",
+          "source_id": "ligue-1",
+          "source_name": "Ligue 1 McDonald's",
+          "source_channel_id": "",
+          "description": "",
+          "is_summary": true,
+          "match_key": "match|lille|ol|ligue-1|round:11",
+          "match_title": "Lille 0-1 OL",
+          "home_team": {
+            "id": null,
+            "name": "Lille",
+            "followed": false
+          },
+          "away_team": {
+            "id": "ol",
+            "name": "OL",
+            "followed": true
+          },
+          "score": "0-1",
+          "competition": "Ligue 1",
+          "match_date": null,
+          "team_ids": [
+            "ol"
+          ],
+          "match_confidence": "title-pair",
+          "summary_keywords": [],
+          "teams": [
+            {
+              "id": "ol",
+              "name": "OL"
+            }
+          ],
+          "embed_allowed": true,
+          "availability_fr": null,
+          "availability_reason": "youtube-probe-unknown",
+          "availability_checked_at": "2026-12-26T19:58:13.863925+00:00"
+        }
+      ]
+    },
+    {
+      "match_key": "match|brest|ol|ligue-1|round:10",
+      "title": "Brest 2-0 OL",
+      "home_team": {
+        "id": null,
+        "name": "Brest",
+        "followed": false
+      },
+      "away_team": {
+        "id": "ol",
+        "name": "OL",
+        "followed": true
+      },
+      "score": "2-0",
+      "competition": "Ligue 1",
+      "match_date": null,
+      "published_at": null,
+      "team_ids": [
+        "ol"
+      ],
+      "team_names": [
+        "OL"
+      ],
+      "sources_count": 1,
+      "sources": [
+        {
+          "id": "ligue-1",
+          "name": "Ligue 1 McDonald's"
+        }
+      ],
+      "videos": [
+        {
+          "id": "ylrzxgwQeUg",
+          "title": "STADE BRESTOIS 29 - OLYMPIQUE LYONNAIS (2-0) | Week 10 - Ligue 1 McDonald's 26/27",
+          "url": "https://www.youtube.com/watch?v=ylrzxgwQeUg",
+          "published_at": null,
+          "updated_at": null,
+          "thumbnail": "https://i.ytimg.com/vi/ylrzxgwQeUg/hqdefault.jpg",
+          "source_id": "ligue-1",
+          "source_name": "Ligue 1 McDonald's",
+          "source_channel_id": "",
+          "description": "",
+          "is_summary": true,
+          "match_key": "match|brest|ol|ligue-1|round:10",
+          "match_title": "Brest 2-0 OL",
+          "home_team": {
+            "id": null,
+            "name": "Brest",
+            "followed": false
+          },
+          "away_team": {
+            "id": "ol",
+            "name": "OL",
+            "followed": true
+          },
+          "score": "2-0",
+          "competition": "Ligue 1",
+          "match_date": null,
+          "team_ids": [
+            "ol"
+          ],
+          "match_confidence": "title-pair",
+          "summary_keywords": [],
+          "teams": [
+            {
+              "id": "ol",
+              "name": "OL"
+            }
+          ],
+          "embed_allowed": true,
+          "availability_fr": null,
+          "availability_reason": "youtube-probe-unknown",
+          "availability_checked_at": "2026-12-26T19:58:31.919230+00:00"
+        }
+      ]
+    },
+    {
+      "match_key": "match|ol|angers|ligue-1|round:9",
+      "title": "OL 2-0 Angers",
+      "home_team": {
+        "id": "ol",
+        "name": "OL",
+        "followed": true
+      },
+      "away_team": {
+        "id": null,
+        "name": "Angers",
+        "followed": false
+      },
+      "score": "2-0",
+      "competition": "Ligue 1",
+      "match_date": null,
+      "published_at": null,
+      "team_ids": [
+        "ol"
+      ],
+      "team_names": [
+        "OL"
+      ],
+      "sources_count": 1,
+      "sources": [
+        {
+          "id": "ligue-1",
+          "name": "Ligue 1 McDonald's"
+        }
+      ],
+      "videos": [
+        {
+          "id": "lCzYvdGDFF0",
+          "title": "OLYMPIQUE LYONNAIS - ANGERS SCO (2-0) | Week 9 - Ligue 1 McDonald's 26/27",
+          "url": "https://www.youtube.com/watch?v=lCzYvdGDFF0",
+          "published_at": null,
+          "updated_at": null,
+          "thumbnail": "https://i.ytimg.com/vi/lCzYvdGDFF0/hqdefault.jpg",
+          "source_id": "ligue-1",
+          "source_name": "Ligue 1 McDonald's",
+          "source_channel_id": "",
+          "description": "",
+          "is_summary": true,
+          "match_key": "match|ol|angers|ligue-1|round:9",
+          "match_title": "OL 2-0 Angers",
+          "home_team": {
+            "id": "ol",
+            "name": "OL",
+            "followed": true
+          },
+          "away_team": {
+            "id": null,
+            "name": "Angers",
+            "followed": false
+          },
+          "score": "2-0",
+          "competition": "Ligue 1",
+          "match_date": null,
+          "team_ids": [
+            "ol"
+          ],
+          "match_confidence": "title-pair",
+          "summary_keywords": [],
+          "teams": [
+            {
+              "id": "ol",
+              "name": "OL"
+            }
+          ],
+          "embed_allowed": true,
+          "availability_fr": null,
+          "availability_reason": "youtube-probe-unknown",
+          "availability_checked_at": "2026-12-26T19:58:49.951565+00:00"
+        }
+      ]
+    },
+    {
+      "match_key": "match|psg|ol|ligue-1|round:8",
+      "title": "PSG 2-0 OL",
+      "home_team": {
+        "id": "psg",
+        "name": "PSG",
+        "followed": true
+      },
+      "away_team": {
+        "id": "ol",
+        "name": "OL",
+        "followed": true
+      },
+      "score": "2-0",
+      "competition": "Ligue 1",
+      "match_date": null,
+      "published_at": null,
+      "team_ids": [
+        "ol",
+        "psg"
+      ],
+      "team_names": [
+        "OL",
+        "PSG"
+      ],
+      "sources_count": 1,
+      "sources": [
+        {
+          "id": "ligue-1",
+          "name": "Ligue 1 McDonald's"
+        }
+      ],
+      "videos": [
+        {
+          "id": "SPMb5AgVFik",
+          "title": "PARIS SAINT-GERMAIN - OLYMPIQUE LYONNAIS (2-0) | Week 8 - Ligue 1 McDonald's 26/27",
+          "url": "https://www.youtube.com/watch?v=SPMb5AgVFik",
+          "published_at": null,
+          "updated_at": null,
+          "thumbnail": "https://i.ytimg.com/vi/SPMb5AgVFik/hqdefault.jpg",
+          "source_id": "ligue-1",
+          "source_name": "Ligue 1 McDonald's",
+          "source_channel_id": "",
+          "description": "",
+          "is_summary": true,
+          "match_key": "match|psg|ol|ligue-1|round:8",
+          "match_title": "PSG 2-0 OL",
+          "home_team": {
+            "id": "psg",
+            "name": "PSG",
+            "followed": true
+          },
+          "away_team": {
+            "id": "ol",
+            "name": "OL",
+            "followed": true
+          },
+          "score": "2-0",
+          "competition": "Ligue 1",
+          "match_date": null,
+          "team_ids": [
+            "ol",
+            "psg"
+          ],
+          "match_confidence": "title-pair",
+          "summary_keywords": [],
+          "teams": [
+            {
+              "id": "psg",
+              "name": "PSG"
+            },
+            {
+              "id": "ol",
+              "name": "OL"
+            }
+          ],
+          "embed_allowed": true,
+          "availability_fr": null,
+          "availability_reason": "youtube-probe-unknown",
+          "availability_checked_at": "2026-12-26T19:59:09.975526+00:00"
+        }
+      ]
+    },
+    {
+      "match_key": "match|ol|nice|ligue-1|round:7",
+      "title": "OL 2-1 Nice",
+      "home_team": {
+        "id": "ol",
+        "name": "OL",
+        "followed": true
+      },
+      "away_team": {
+        "id": null,
+        "name": "Nice",
+        "followed": false
+      },
+      "score": "2-1",
+      "competition": "Ligue 1",
+      "match_date": null,
+      "published_at": null,
+      "team_ids": [
+        "ol"
+      ],
+      "team_names": [
+        "OL"
+      ],
+      "sources_count": 1,
+      "sources": [
+        {
+          "id": "ligue-1",
+          "name": "Ligue 1 McDonald's"
+        }
+      ],
+      "videos": [
+        {
+          "id": "pPR-dutWKGY",
+          "title": "OLYMPIQUE LYONNAIS - OGC NICE (2-1) | Week 7 - Ligue 1 McDonald's 26/27",
+          "url": "https://www.youtube.com/watch?v=pPR-dutWKGY",
+          "published_at": null,
+          "updated_at": null,
+          "thumbnail": "https://i.ytimg.com/vi/pPR-dutWKGY/hqdefault.jpg",
+          "source_id": "ligue-1",
+          "source_name": "Ligue 1 McDonald's",
+          "source_channel_id": "",
+          "description": "",
+          "is_summary": true,
+          "match_key": "match|ol|nice|ligue-1|round:7",
+          "match_title": "OL 2-1 Nice",
+          "home_team": {
+            "id": "ol",
+            "name": "OL",
+            "followed": true
+          },
+          "away_team": {
+            "id": null,
+            "name": "Nice",
+            "followed": false
+          },
+          "score": "2-1",
+          "competition": "Ligue 1",
+          "match_date": null,
+          "team_ids": [
+            "ol"
+          ],
+          "match_confidence": "title-pair",
+          "summary_keywords": [],
+          "teams": [
+            {
+              "id": "ol",
+              "name": "OL"
+            }
+          ],
+          "embed_allowed": true,
+          "availability_fr": null,
+          "availability_reason": "youtube-probe-unknown",
+          "availability_checked_at": "2026-12-26T19:59:26.785517+00:00"
+        }
+      ]
+    },
+    {
+      "match_key": "match|strasbourg|psg|ligue-1|round:7",
+      "title": "Strasbourg 1-3 PSG",
+      "home_team": {
+        "id": null,
+        "name": "Strasbourg",
+        "followed": false
+      },
+      "away_team": {
+        "id": "psg",
+        "name": "PSG",
+        "followed": true
+      },
+      "score": "1-3",
+      "competition": "Ligue 1",
+      "match_date": null,
+      "published_at": null,
+      "team_ids": [
+        "psg"
+      ],
+      "team_names": [
+        "PSG"
+      ],
+      "sources_count": 1,
+      "sources": [
+        {
+          "id": "ligue-1",
+          "name": "Ligue 1 McDonald's"
+        }
+      ],
+      "videos": [
+        {
+          "id": "Xd_qKvnCJso",
+          "title": "RC STRASBOURG ALSACE - PARIS SAINT-GERMAIN (1-3) | Week 7 - Ligue 1 McDonald's 26/27",
+          "url": "https://www.youtube.com/watch?v=Xd_qKvnCJso",
+          "published_at": null,
+          "updated_at": null,
+          "thumbnail": "https://i.ytimg.com/vi/Xd_qKvnCJso/hqdefault.jpg",
+          "source_id": "ligue-1",
+          "source_name": "Ligue 1 McDonald's",
+          "source_channel_id": "",
+          "description": "",
+          "is_summary": true,
+          "match_key": "match|strasbourg|psg|ligue-1|round:7",
+          "match_title": "Strasbourg 1-3 PSG",
+          "home_team": {
+            "id": null,
+            "name": "Strasbourg",
+            "followed": false
+          },
+          "away_team": {
+            "id": "psg",
+            "name": "PSG",
+            "followed": true
+          },
+          "score": "1-3",
+          "competition": "Ligue 1",
+          "match_date": null,
+          "team_ids": [
+            "psg"
+          ],
+          "match_confidence": "title-pair",
+          "summary_keywords": [],
+          "teams": [
+            {
+              "id": "psg",
+              "name": "PSG"
+            }
+          ],
+          "embed_allowed": true,
+          "availability_fr": null,
+          "availability_reason": "youtube-probe-unknown",
+          "availability_checked_at": "2026-12-26T19:59:43.420455+00:00"
+        }
+      ]
+    },
+    {
+      "match_key": "match|psg|le-mans|ligue-1|round:6",
+      "title": "PSG 3-1 Le Mans",
+      "home_team": {
+        "id": "psg",
+        "name": "PSG",
+        "followed": true
+      },
+      "away_team": {
+        "id": null,
+        "name": "Le Mans",
+        "followed": false
+      },
+      "score": "3-1",
+      "competition": "Ligue 1",
+      "match_date": null,
+      "published_at": null,
+      "team_ids": [
+        "psg"
+      ],
+      "team_names": [
+        "PSG"
+      ],
+      "sources_count": 1,
+      "sources": [
+        {
+          "id": "ligue-1",
+          "name": "Ligue 1 McDonald's"
+        }
+      ],
+      "videos": [
+        {
+          "id": "M3s0KayuZK8",
+          "title": "PARIS SAINT-GERMAIN - LE MANS FC (3-1) | Week 6 - Ligue 1 McDonald's 26/27",
+          "url": "https://www.youtube.com/watch?v=M3s0KayuZK8",
+          "published_at": null,
+          "updated_at": null,
+          "thumbnail": "https://i.ytimg.com/vi/M3s0KayuZK8/hqdefault.jpg",
+          "source_id": "ligue-1",
+          "source_name": "Ligue 1 McDonald's",
+          "source_channel_id": "",
+          "description": "",
+          "is_summary": true,
+          "match_key": "match|psg|le-mans|ligue-1|round:6",
+          "match_title": "PSG 3-1 Le Mans",
+          "home_team": {
+            "id": "psg",
+            "name": "PSG",
+            "followed": true
+          },
+          "away_team": {
+            "id": null,
+            "name": "Le Mans",
+            "followed": false
+          },
+          "score": "3-1",
+          "competition": "Ligue 1",
+          "match_date": null,
+          "team_ids": [
+            "psg"
+          ],
+          "match_confidence": "title-pair",
+          "summary_keywords": [],
+          "teams": [
+            {
+              "id": "psg",
+              "name": "PSG"
+            }
+          ],
+          "embed_allowed": true,
+          "availability_fr": null,
+          "availability_reason": "youtube-probe-unknown",
+          "availability_checked_at": "2026-12-26T19:59:57.706245+00:00"
+        }
+      ]
+    }
+  ],
   "stats": {
-    "videos": 0,
-    "matches": 0,
+    "videos": 11,
+    "matches": 11,
     "teams": 5,
     "sources": 4
   }
